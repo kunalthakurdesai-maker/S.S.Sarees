@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S.S. Sarees | Premium Silk & Paithani</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #800000; /* Maroon */
+            --accent: #ff9900; /* Amazon Yellow */
+            --buy-now: #fb641b; /* Flipkart Orange */
+            --bg: #f1f3f6;
+        }
+
+        body { font-family: 'Segoe UI', Roboto, sans-serif; margin: 0; background: var(--bg); color: #333; }
+        
+        /* Navbar */
+        nav { background: var(--primary); color: white; padding: 10px 5%; display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.2); }
+        .logo { font-size: 24px; font-weight: bold; color: gold; text-decoration: none; }
+        .search-bar { flex: 0.6; display: flex; }
+        .search-bar input { width: 100%; padding: 8px 15px; border: none; border-radius: 4px 0 0 4px; outline: none; }
+        .search-bar button { padding: 8px 20px; border: none; background: var(--accent); cursor: pointer; border-radius: 0 4px 4px 0; }
+        .nav-icons i { margin-left: 20px; cursor: pointer; font-size: 1.2rem; }
+
+        /* Main Content Layout */
+        .layout { display: flex; padding: 20px 5%; gap: 20px; }
+
+        /* Sidebar Filters */
+        aside { width: 250px; background: white; padding: 20px; border-radius: 4px; height: fit-content; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+        aside h4 { margin-top: 0; border-bottom: 1px solid #eee; padding-bottom: 10px; }
+        .filter-group { margin-bottom: 20px; }
+        .filter-group label { display: block; margin: 8px 0; font-size: 14px; cursor: pointer; }
+
+        /* Product Grid */
+        main { flex: 1; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+        .product-card { background: white; border-radius: 4px; padding: 15px; transition: transform 0.2s; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+        .product-card:hover { transform: translateY(-5px); box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        .img-placeholder { width: 100%; height: 320px; background: #f9f9f9; border-radius: 4px; display: flex; align-items: center; justify-content: center; color: #ccc; font-weight: bold; }
+        
+        .product-info h3 { font-size: 16px; margin: 15px 0 5px; color: #212121; }
+        .rating { color: #388e3c; font-weight: bold; font-size: 14px; margin-bottom: 5px; }
+        .price-tag { font-size: 20px; font-weight: bold; margin-bottom: 15px; }
+        .mrp { text-decoration: line-through; color: #878787; font-size: 14px; margin-left: 8px; }
+
+        /* Buttons */
+        .btn-container { display: flex; gap: 8px; }
+        button.action-btn { flex: 1; border: none; padding: 12px 5px; border-radius: 2px; font-weight: bold; cursor: pointer; text-transform: uppercase; font-size: 12px; }
+        .btn-cart { background: var(--accent); color: #212121; }
+        .btn-buy { background: var(--buy-now); color: white; }
+
+        @media (max-width: 768px) {
+            .layout { flex-direction: column; }
+            aside { width: 100%; box-sizing: border-box; }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="#" class="logo">S.S. SAREES</a>
+    <div class="search-bar">
+        <input type="text" placeholder="Search for Silk, Paithani, Cotton...">
+        <button><i class="fa fa-search"></i></button>
+    </div>
+    <div class="nav-icons">
+        <i class="fa fa-user"></i>
+        <i class="fa fa-heart"></i>
+        <i class="fa fa-shopping-cart"></i>
+    </div>
+</nav>
+
+<div class="layout">
+    <aside>
+        <h4>Filters</h4>
+        <div class="filter-group">
+            <strong>Categories</strong>
+            <label><input type="checkbox"> Silk Cotton</label>
+            <label><input type="checkbox"> Pure Paithani</label>
+            <label><input type="checkbox"> Banarasi</label>
+        </div>
+        <div class="filter-group">
+            <strong>Price Range</strong>
+            <label><input type="radio" name="price"> $200 - $500</label>
+            <label><input type="radio" name="price"> $500 - $1500</label>
+            <label><input type="radio" name="price"> $1500 - $3000</label>
+        </div>
+    </aside>
+
+    <main>
+        <div class="product-card">
+            <div class="img-placeholder" style="background-color: #ffebee; color: #c62828;">Fuchsia Silk</div>
+            <div class="product-info">
+                <p class="rating">4.5 ★ (120)</p>
+                <h3>Royal Fuchsia Paithani Saree</h3>
+                <div class="price-tag">$2,850 <span class="mrp">$4,000</span></div>
+                <div class="btn-container">
+                    <button class="action-btn btn-cart">Add to Cart</button>
+                    <button class="action-btn btn-buy">Buy Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="img-placeholder" style="background-color: #e0f2f1; color: #00695c;">Mint Green</div>
+            <div class="product-info">
+                <p class="rating">4.2 ★ (85)</p>
+                <h3>Summer Mint Silk Cotton</h3>
+                <div class="price-tag">$450 <span class="mrp">$800</span></div>
+                <div class="btn-container">
+                    <button class="action-btn btn-cart">Add to Cart</button>
+                    <button class="action-btn btn-buy">Buy Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="img-placeholder" style="background-color: #fffde7; color: #f9a825;">Gold Yellow</div>
+            <div class="product-info">
+                <p class="rating">4.8 ★ (210)</p>
+                <h3>Golden Sunshine Handloom Silk</h3>
+                <div class="price-tag">$1,200 <span class="mrp">$1,500</span></div>
+                <div class="btn-container">
+                    <button class="action-btn btn-cart">Add to Cart</button>
+                    <button class="action-btn btn-buy">Buy Now</button>
+                </div>
+            </div>
+        </div>
+    </main>
+</div>
+
+<script>
+    // Placeholder for "Add to Cart" logic
+    document.querySelectorAll('.btn-cart').forEach(button => {
+        button.onclick = () => alert("Added to S.S. Sarees cart!");
+    });
+</script>
+
+</body>
+</html>
